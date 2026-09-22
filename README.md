@@ -32,6 +32,6 @@ A passionate developer focused on building intelligent software solutions. I spe
 
 ### 🤝 Let's Connect!
 
-* **Portfolio:** [asthaportfolio.com](https://github.com)
-* **LinkedIn:** [Your LinkedIn Link](🔗)
-* **Email:** [your.email@email.com](mailto:your.email@email.com)
+* **Portfolio:** https://github.com/asme07/Astha-Portfolio
+* **LinkedIn:** https://www.linkedin.com/in/astha-singh-006603317/
+* **Email:** aasuthakur2607@gmail.com
