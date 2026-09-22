@@ -24,7 +24,7 @@ A passionate developer focused on building intelligent software solutions. I spe
 ### 📊 GitHub Activity & Statistics
 
 <p align="center">
-  <img src="https://vercel.app" alt="Astha's GitHub Stats" width="48%" />
+  <img src="https://shion.dev" alt="Astha's GitHub Stats" width="48%" />
   <img src="https://herokuapp.com" alt="Astha's GitHub Streak" width="48%" />
 </p>
 
